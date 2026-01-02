@@ -1,0 +1,58 @@
+
+    <html>
+    <head>
+        <title>Data Quality Report</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 40px; }
+            h1 { color: #2c3e50; }
+            table { border-collapse: collapse; width: 100%; }
+            th, td { border: 1px solid #ddd; padding: 8px; }
+            th { background-color: #f4f4f4; }
+            .summary { margin-bottom: 20px; }
+            .invalid { color: red; }
+            .valid { color: green; }
+        </style>
+    </head>
+    <body>
+        <h1>Data Quality Report</h1>
+
+        <div class="summary">
+            <p><strong>Generated:</strong> 2026-01-02 21:41:22</p>
+            <p><strong>Total Records:</strong> 5</p>
+            <p><strong>Invalid Records:</strong>
+                <span class="invalid">4</span>
+            </p>
+            <p><strong>Overall Status:</strong>
+                <span class="invalid">
+                    FAIL
+                </span>
+            </p>
+        </div>
+
+        <h2>Validation Issues</h2>
+        <table>
+            <tr>
+                <th>Column</th>
+                <th>Issue</th>
+            </tr>
+            
+        <tr>
+            <td>name</td>
+            <td>1 null values</td>
+        </tr>
+        
+        <tr>
+            <td>date_of_birth</td>
+            <td>4 null values</td>
+        </tr>
+        
+        <tr>
+            <td>salary</td>
+            <td>Values below minimum 0</td>
+        </tr>
+        
+        </table>
+
+    </body>
+    </html>
+    

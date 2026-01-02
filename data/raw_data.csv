@@ -1,0 +1,6 @@
+id,name,date_of_birth,salary
+1,John Doe,1998/02/15,45000
+2,Jane Smith,15-06-1997,52000
+3,,1995-11-20,-1000
+4,Rahul Kumar,1999-07-30,not_available
+5,Asha Patel,1998-13-01,38000

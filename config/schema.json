@@ -1,0 +1,27 @@
+{
+  "dataset_name": "employee_records",
+  "columns": {
+    "id": {
+      "type": "integer",
+      "required": true,
+      "description": "Unique employee identifier"
+    },
+    "name": {
+      "type": "string",
+      "required": true,
+      "description": "Employee full name"
+    },
+    "date_of_birth": {
+      "type": "date",
+      "required": true,
+      "format": "%Y-%m-%d",
+      "description": "Date of birth in ISO format"
+    },
+    "salary": {
+      "type": "float",
+      "required": false,
+      "min": 0,
+      "description": "Monthly salary"
+    }
+  }
+}
